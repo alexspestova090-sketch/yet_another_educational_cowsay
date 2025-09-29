@@ -1,0 +1,12 @@
+# Seal for cowsay
+$the_cow = <<EOC;
+  $thoughts
+   $thoughts
+      .
+     ":"
+   ___:____     |"\\/""|
+ ,'        `.    \\  /
+ |  O        \\___/  |
+~^~^~^~^~^~^~^~^~^~^~^~^~
+EOC
+
